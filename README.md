@@ -4,6 +4,10 @@ A Python-based project for constructing and visualizing implied volatility surfa
 
 The analysis compares an index ETF (SPY) with a single equity (META) to highlight structural differences between diversified market risk and idiosyncratic, event-driven volatility.
 
+## At a Glance
+
+![SPY Surface](figures/spy_vol_surface.png)
+
 ## Problem Context
 
 Implied volatility contains forward-looking information about market expectations, risk asymmetry, and event uncertainty, but raw options data is noisy and difficult to interpret without proper structuring. This project was built to transform raw option chains into interpretable volatility smiles, term structures, and surfaces, allowing for systematic comparison across assets and maturities.
@@ -69,7 +73,6 @@ Implied volatility contains forward-looking information about market expectation
 ### Three-Dimensional Implied Volatility Surfaces
 
 #### SPY Surface
-![SPY Surface](figures/spy_vol_surface.png)
 
 - Smooth surface  
 - Mild curvature across strikes and maturities  
